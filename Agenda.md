@@ -5,9 +5,9 @@ Be sure to join us for the early tutorial day on
 
 # Main Event Agenda
 
-## Thursday - September 26 - Hack Day!
+## Thursday - September 26 - Code Day!
 
-[[Hack Day|HackDay]] ideas in progress! Input welcome!
+[[Code Day|CodeDay]] ideas in progress! Input welcome!
 
 ## Friday - September 27 - Stack Day / Lightning talks / Keynote
 
