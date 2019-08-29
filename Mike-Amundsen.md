@@ -12,25 +12,6 @@ Mike Amundsen is Lead API Architect for the [API Academy](http://apiacademy.co) 
 ## Proposed Talks
 Below are some talk topics/ideas for this year's event.
 
-### Using Web Sequence Diagrams for your APIs
-_WSD: from design to docs_
-
-I've been working on a set of CLI tools to make desgining, building, and documention APIs easier to do and a bit more repeatable/reliable over time.  One of the tools I've been using lately is the Web Sequence Diagram (WSD) web app. I'll show what WSD looks like, review the thinking behind it, and how it helps me design, document, and eventually build my APIs.
-
-#### Links mentioned in the talks:
-
- * [[ Web Sequence Diagrams WebApp | https://www.websequencediagrams.com/]]
- * [[ wsd-gen CLI utility (repo) | https://github.com/mamund/wsd-gen]]
- * [[ AI "reading" whiteboard, writing HTML | https://www.reddit.com/r/programming/comments/9j1alv/from_wireframe_to_html_code_a_great_milestone/ ]]
- * [[ Slides | http://amundsen.com/talks/2018-09-restfest/ ]]
-
-#### Additional Links (from discussions):
-
- * [[Sketch.systems | https://sketch.systems/ ]]
- * [[ PlantUML spec | http://plantuml.com/ ]] and [[ PlantUML for VS Code | https://marketplace.visualstudio.com/items?itemName=jebbs.plantuml ]]
- * [[ Graphs from Text | http://algoplay.com/2016/12/11/graphviz/ ]]
-
-<!--
 ### Hypermedia Patterns [Featured-Talk](Featured-Talk)
 _Code Patterns and Best Practices for Building Autonomous Clients_
 
@@ -51,4 +32,23 @@ This is a short straightforward into into ALPS and attempts to answer the questi
  * [[ ALPS Draft Spec | https://tools.ietf.org/html/draft-amundsen-richardson-foster-alps-02]]
  * Slides (TBD)
 
+
+<!--
+### Using Web Sequence Diagrams for your APIs
+_WSD: from design to docs_
+
+I've been working on a set of CLI tools to make desgining, building, and documention APIs easier to do and a bit more repeatable/reliable over time.  One of the tools I've been using lately is the Web Sequence Diagram (WSD) web app. I'll show what WSD looks like, review the thinking behind it, and how it helps me design, document, and eventually build my APIs.
+
+#### Links mentioned in the talks:
+
+ * [[ Web Sequence Diagrams WebApp | https://www.websequencediagrams.com/]]
+ * [[ wsd-gen CLI utility (repo) | https://github.com/mamund/wsd-gen]]
+ * [[ AI "reading" whiteboard, writing HTML | https://www.reddit.com/r/programming/comments/9j1alv/from_wireframe_to_html_code_a_great_milestone/ ]]
+ * [[ Slides | http://amundsen.com/talks/2018-09-restfest/ ]]
+
+#### Additional Links (from discussions):
+
+ * [[Sketch.systems | https://sketch.systems/ ]]
+ * [[ PlantUML spec | http://plantuml.com/ ]] and [[ PlantUML for VS Code | https://marketplace.visualstudio.com/items?itemName=jebbs.plantuml ]]
+ * [[ Graphs from Text | http://algoplay.com/2016/12/11/graphviz/ ]]
 -->
