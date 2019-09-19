@@ -1,7 +1,4 @@
-Web application developer. Currently works on enterprise CRM challenges leveraging Laravel, Drupal, and WordPress. Big fan of VueJS, NodeJS, and Docker
+[Professional Services](https://pantheon.io/docs/professional-services/) at [Pantheon](https://pantheon.io/). Helping solve hard problems with scaling and edge cases leveraging Google Compute Platform, Fastly, and Drupal/WordPress.
 
 ## Talk ideas
-
-**5-in-5** -- Using Lando for Local Dev
-
-**Featured** -- Show and Tell, Escape Room powered by REST (_partially anyway_)
+TBD
