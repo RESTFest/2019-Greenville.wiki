@@ -1,2 +1,8 @@
 
-I'm a software engineer at Benefitfocus. I've done a little bit of REST API work and it's becoming a larger focus for us. I'm looking forward to my first RestFest! I do Java by day and Elixir as much as I can!
+I'm a Senior Software Engineer at [Earnnest](https://www.earnnest.com). I have done some REST based API work and will start building GraphQL API's 
+
+
+
+## Talk Ideas
+GraphQL subscriptions in Elixir/Phoenix with the Absinthe library
+
