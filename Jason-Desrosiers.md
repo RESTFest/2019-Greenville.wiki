@@ -1,25 +1,25 @@
 # Jason Desrosiers
 
-Jason Desrosiers is a software consultant with [8th Light](https://8thlight.com/). He is passionate about Hypermedia, Test Driven Development, clean code, programming languages, and agile methodologies.
-
 * Github: [jdesrosiers](https://github.com/jdesrosiers)
 * Twitter: [@jasondesrosiers](https://twitter.com/jasondesrosiers)
 * Blog: [Jason Desrosiers @ 8thLight](https://8thlight.com/blog/jason-desrosiers/)
 
 ## Hypermedia
 
-Jason is interested in generic hypermedia clients, which he calls hypermedia "browsers". He is in the early stages of developing a new hypermedia media type and building a reference implementation of a browser for that media type.
+Jason is developing the [Hyperjump Browser][browser] to explore new concepts and approaches to generic hypermedia clients. Other elements of the Hyperjump project include a new media type based on [JSON Reference (JRef)][jref], a [web client][explore], a [JRef validator similar to JSON Schema][validation], and a [web client for Hyperjump Validation][validate].
 
 ## JSON Schema
 
-Jason is an expert in JSON Schema and is the top answer of [`jsonschema`](https://stackoverflow.com/questions/tagged/jsonschema) questions on Stack Overflow. He is currently working on a JSON Schema-like project that attempts to challenge some of the choices made with JSON Schema and experiment with some new ideas.
+Jason is an expert in JSON Schema and is the top answer of [`jsonschema`](https://stackoverflow.com/questions/tagged/jsonschema) questions on Stack Overflow. He is currently working on a JSON Schema-like project called [Hyperjump Validation][validation] that attempts to challenge some of the choices made with JSON Schema and experiment with some new ideas.
 
-# Proposed Talks
+## Talk
 
-## Jsonary Demo
+### The Hyperjump Browser
 
-A demo of a JSON Hyper-Schema (Draft-04) API using the Jsonary browser. People tend to think of generic hypermedia clients (browsers) as a complex and difficult problem. This demo shows that the concept can be both simple and powerful. https://github.com/jdesrosiers/todo-api
+This talk will cover the [Hyperjump Browser][browser] and the [JRef media type][jref] as well as the generic hypermedia client concepts that have influenced it's design.
 
-## JSON Schema - The Good Parts
-
-JSON Schema can be a powerful tool, but it also has some dark corners we're better off avoiding. This talk will cover the good, the bad, and the ugly of both common practices and the specification.
+[browser]: https://github.com/jdesrosiers/hyperjump-browser
+[jref]: https://github.com/jdesrosiers/hyperjump-browser/tree/master/lib/json-reference
+[explore]: https://explore.hyperjump.io/#https://swapi.hyperjump.io/api/films/1
+[validation]: https://github.com/jdesrosiers/hyperjump-validation
+[validate]: https://validate.hyperjump.io
