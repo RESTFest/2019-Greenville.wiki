@@ -7,7 +7,7 @@ Place to collect reading recommendations
 * [Learning GraphQL](http://shop.oreilly.com/product/0636920137269.do)
 * [RESTful Web APIs](http://restfulwebapis.com/)
 * [The Design of Everyday APIs](https://www.manning.com/books/the-design-of-everyday-apis): Arnaud Lauret
-
+* [REST in Practice](https://www.amazon.com/REST-Practice-Hypermedia-Systems-Architecture/dp/0596805829)
 
 ### Non Technical, Non-Fiction 
 
