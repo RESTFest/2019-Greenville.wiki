@@ -19,9 +19,9 @@ The plan is to identify projects that will help promote/improve this open DISCO 
 
  * Discussion/Presentation : The Challenge of Service-Level Discovery on the Open Web
  * Short Demo of Open DISCO
- * Project Planning
+ * Project Planning (see possible project work below)
  * **BREAK**
- * Project Plan StandUp
+ * Project Plan StandUp (teams announce projects)
  * Project Work Begins
 
 ### Lunch
@@ -34,5 +34,17 @@ The plan is to identify projects that will help promote/improve this open DISCO 
 
 ### Celebration
 After the hard work, we'll all enjoy a Code Day Tea Bar/Crawl courtesy of our Code Day Sponsor [Wiley](https://www.wiley.com/en-us)
+
+## Possible Project Work for Code Day
+ * Clean up the DISCO Specification content
+ * Code an example DISCO Registry Server
+ * Code API clients that self-register w/ a DISCO server
+ * Code API clients that discovery dependent services using a DISCO server
+ * Write up possible extensions for the DISCO spec
+   * Improved Search
+   * Security
+   * Federation
+   * ????
+ 
 
 More info soon!
