@@ -16,20 +16,20 @@ Be sure to join us for the early tutorial day on
 - 10:30 - 10:45 : **Break**
 - 10:45 - 12:00 : 3 roughly ~20-30 minute talks
 - 12:00 - 1:00 : **Lunch**
-- 1:00 - 2:30 : 3 roughly ~20-30 minute talks
+- 1:00 - 2:00 : [Keynote](http://2019.restfest.org/east/schedule.html#keynote) by [[Lorinda Brandon]]
+- 2:00 - 2:30 : Keynote Q&A
 - 2:30 - 3:00 : **Break**
 - 3:00 - 4:30 : 3 roughly ~20-30 minute talks
 - 4:30 - 4:45 : Daily Wrap Up
-- 4:45 - 6:30 : Grab Dinner **Near By**
-- 6:30 - 7:00 : **Espresso Bar Open**
-- 7:00 - 8:30 : [Keynote](http://2019.restfest.org/east/schedule.html#keynote) by [[Lorinda Brandon]]
-- 9:30 - until : [[Board Games |Board-Games]] & Fan-made [StarTrek Continues](https://startrekcontinues.com/) films
-  - (probably) [OpenWorks](http://joinopenworks.com/) 3rd floor space in [101 N Main St.](https://goo.gl/maps/vXRj8HFek8s)
+- 4:45 - 6:45 : Grab Dinner **Near By**
+- 6:45 - 7:00 : **Espresso Bar Open**
+- 7:00 - until : [[Board Games |Board-Games]] & Fan-made [StarTrek Continues](https://startrekcontinues.com/) films
+  - [OpenWorks](http://joinopenworks.com/) 3rd floor space in [101 N Main St.](https://goo.gl/maps/vXRj8HFek8s)
   - go to [Richardson St. Garage](https://goo.gl/maps/erCwZRVeX9R2), up to the 3rd floor, find the door on the south-side wall, ring the bell, play games, watch movies
 
 ## Saturday - September 28 - Final Day! / Lightning talks / After Party
 
-- 8:30 - 10:00 : Welcome, Breakfast
+- 8:30 - 10:00 : Welcome, Breakfast at [Coffee Underground](https://goo.gl/maps/sJ2xPshLCrPXW7AR6)
 - 10:00 - 12:00 : 4 roughly ~20-30 minute talks
 - 12:00 - 1:00 : **Lunch**
 - 1:00 - 2:30 : 3 roughly ~20-30 minute talks
@@ -38,7 +38,7 @@ Be sure to join us for the early tutorial day on
 - 4:30 - 4:45 : Daily Wrap Up
 - 4:45 - 6:00 : Head to the After Party!
 - 6:00 - until : **After Party!**
-  - (probably) [Liberty Tap Room](https://goo.gl/maps/zgDT5dA8gTB2) near the [Greenville Drive Stadium](https://goo.gl/maps/vtfakvsnSp42)
+  - [World Piece](https://goo.gl/maps/FHCpmy99ZTEjrKrA9)
 
 ## Sunday - September 30 - (optional hangout) Brunch at Coffee Underground
 - 9:30 am - [[Sunday Brunch]]
