@@ -7,7 +7,7 @@ Be sure to join us for the early tutorial day on
 
 ## Thursday - September 26 - Code Day!
 
-[[Code Day|CodeDay]] ideas in progress! Input welcome!
+[[Code Day|CodeDay]] - join us for OpenDISCO code-a-thon!
 
 ## Friday - September 27 - Stack Day / Lightning talks / Keynote
 
