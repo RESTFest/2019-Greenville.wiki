@@ -2,7 +2,7 @@
 
 ![Ben Ramsey avatar](https://www.gravatar.com/avatar/0c217b9a7dd0aa31ed40bd0f453727e1.png?s=150 "Ben Ramsey")
 
-I’m Ben, a web developer, author, & speaker. I’ve been at this for over 20 years, about I’m always eager to help. If you have questions about the Web, FOSS, PHP, or APIs, feel free to ask.
+I’m Ben, a web developer, author, & speaker. I’ve been at this for over 20 years, and I’m always eager to help. If you have questions about the Web, FOSS, PHP, or APIs, feel free to ask.
 
 I advocate for decentralization, open source, open standards, and the Commons; I believe good UX is the key to mass adoption.
 
