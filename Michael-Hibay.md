@@ -1,14 +1,14 @@
 ## Michael Hibay
 
-<!--- ![alt text](http://amundsen.com/images/mca-photos/mca-icon-d.jpg "Mike Amundsen")
+<!--- ![alt text](http://amundsen.com/images/mca-photos/mca-icon-d.jpg "Mike Amundsen") -->
 
-Mike Amundsen is Lead API Architect for the [API Academy](http://apiacademy.co) at CA Technologies. He is responsible for working with companies to provide insight into how best to capitalize on the myriad opportunities APIs present to both consumers and the enterprise.
+Michael Hibay is an API Evangelist, Architect at [Vanguard](https://vanguard.com), Java developer, and open source contributor working to drive the adoption and evolution of digital businesses using API first strategies. He focuses on the organizational, fiscal, and technical requirements to enabling digital transformations and evolving digital businesses to accelerate the delivery of consumer value. He is a strong privacy, security, and governance advocate constantly seeking to build secure guard rails to maintain safety at the speed of digital business.
 
- * http://amundsen.com
- * http://github.com/mamund
- * http://twitter.com/mamund
- * http://linkedin.com/in/mamund
-
+ * https://blog.michaelhibay.com
+ * https://github.com/hibaymj
+ * https://twitter.com/hibaymj
+ * https://www.linkedin.com/in/michael-hibay-362b2461
+<!---
 ## Proposed Talks
 Below are some talk topics/ideas for this year's event.
 
