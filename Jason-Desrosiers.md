@@ -8,7 +8,7 @@
 
 Jason is developing the [Hyperjump Browser][browser] to explore new concepts and approaches to generic hypermedia clients. Other elements of the Hyperjump project include a new media type based on [JSON Reference (JRef)][jref], a [web client][explore], a [JRef validator similar to JSON Schema][validation], and a [web client for Hyperjump Validation][validate].
 
-Jason has also created the [Hypermedia Maturity Model (HMM)](https://8thlight.com/blog/jason-desrosiers/2018/05/30/the-hypermedia-maturity-model.html) for evaluating hypermedia media types.
+Jason has also created the [Hypermedia Maturity Model (HMM)][hmm] for evaluating hypermedia media types.
 
 ## JSON Schema
 
@@ -20,8 +20,13 @@ Jason is an expert in JSON Schema and is the top answer of [`jsonschema`](https:
 
 This talk will cover the [Hyperjump Browser][browser] and the [JRef media type][jref] as well as the generic hypermedia client concepts that have influenced it's design.
 
+### Hypermedia Maturity Model
+
+The [Hypermedia Maturity Model (HMM)][hmm] takes the Richardson Maturity Model (RMM) level 2 and splits it into four more levels.
+
 [browser]: https://github.com/jdesrosiers/hyperjump-browser
 [jref]: https://github.com/jdesrosiers/hyperjump-browser/tree/master/lib/json-reference
 [explore]: https://explore.hyperjump.io/#https://swapi.hyperjump.io/api/films/1
 [validation]: https://github.com/jdesrosiers/hyperjump-validation
 [validate]: https://validate.hyperjump.io
+[hmm]: https://8thlight.com/blog/jason-desrosiers/2018/05/30/the-hypermedia-maturity-model.html
