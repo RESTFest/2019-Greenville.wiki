@@ -2,7 +2,7 @@
 
 <!--- ![alt text](http://amundsen.com/images/mca-photos/mca-icon-d.jpg "Mike Amundsen") -->
 
-Michael Hibay is an API Evangelist, Architect at [Vanguard](https://vanguard.com), Java developer, and open source contributor working to drive the adoption and evolution of digital businesses using API first strategies. He focuses on the organizational, fiscal, and technical requirements to enabling digital transformations and evolving digital businesses to accelerate the delivery of consumer value. He is a strong privacy, security, and governance advocate constantly seeking to build secure guard rails to maintain safety at the speed of digital business.
+Michael Hibay is an API Evangelist, Enterprise Architect at [Vanguard](https://vanguard.com), Java developer, and open source contributor working to drive the adoption and evolution of digital businesses using API first strategies. He focuses on the organizational, fiscal, and technical requirements to enabling digital transformations and evolving digital businesses to accelerate the delivery of consumer value. He is a strong privacy, security, and governance advocate constantly seeking to build secure guard rails to maintain safety at the speed of digital business.
 
  * https://blog.michaelhibay.com
  * https://github.com/hibaymj
