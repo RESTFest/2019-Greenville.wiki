@@ -16,6 +16,11 @@ Below are some talk topics/ideas for this year's event.
 10 years of API design and development boiled down into three easy questions.
  * Slides (TBD)
 
+### Hiding Hypermedia in plain sight [Featured-Talk](Featured-Talk)
+_Reducing the risk of adopting Hypermedia APIs at your organization_
+
+ * Slides (TBD)
+
 <!---
 ### Hypermedia Patterns [Featured-Talk](Featured-Talk)
 _Code Patterns and Best Practices for Building Autonomous Clients_
