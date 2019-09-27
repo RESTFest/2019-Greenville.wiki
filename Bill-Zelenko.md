@@ -2,3 +2,5 @@
 
 [Github](https://github.com/zelenko)
 
+==Proposed Talks
+* React Native
