@@ -21,7 +21,7 @@ Be sure to join us for the early tutorial day on
   - [[Jake Hendley]]
   - [[James Neyer]]
   - [[Paul Sullivan]] - GraphQL subscriptions in Elixir/Phoenix with the Absinthe library
-  - ???
+  - [[Michael Hibay]]- API Design in 3 Questions
 - 12:00 - 1:00 : **Lunch**
 - 1:00 - 2:00 : [Keynote](http://2019.restfest.org/east/schedule.html#keynote) by [[Lorinda Brandon]]
 - 2:00 - 2:30 : Keynote Q&A
@@ -45,12 +45,12 @@ Be sure to join us for the early tutorial day on
   - [[Stephen Mizell]]
   - [[Sedky Abou-Shamalah]]
   - [[Michael Hibay]]- Hiding Hypermedia in Plain Sight
-  - [[Brynette Stewart]] Less than 10 minute talk
+  - ??? 
 - 12:00 - 1:00 : **Lunch**
 - 1:00 - 2:30 : 3 roughly ~20-30 minute talks
   - [[Mike Amundsen]]
   - [[Ben Ramsey]] (~30 mins)
-  - [[Andrew Elster]]
+  - ???
   - ???
 - 2:30 - 3:00 : **Break**
 - 3:00 - 4:30 : 3 roughly ~20-30 minute talks
