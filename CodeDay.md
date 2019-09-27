@@ -46,5 +46,14 @@ After the hard work, we'll all enjoy a Code Day Tea Bar/Crawl courtesy of our Co
    * Federation
    * ????
  
+## Actual Project Work for Code Day 2019
+Thanks to all for contributions to the DISCO spec and reference implementations for Code Day this year. Below is a (partial?) list of contributions demoed at the end of the day. Feel free to modify this list as needed. -- @mamund
 
-More info soon!
+ * https://github.com/jhendley25/disco-on-rails - Reference DISCO registry on rails, WIP.
+ * https://github.com/imjohnbo/sea-of-tranquility-farmers-association and https://github.com/imjohnbo/lunar-veggie-farmer- @imjohnbo used Glitch to build a DISCO service that provides lunar vegetables. Contribute to imjohnbo/lunar-veggie-farmer
+ * https://github.com/FilmKnurd/disco_ex - Elixir Open DISCO server.
+ * https://open-disco.glitch.me/ and http://applicaster.github.io/siren-browser/#/siren-browser?url=https:%2F%2Fopen-disco.glitch.me
+ * https://github.com/open-disco/registry/pulls?q=is%3Apr+is%3Aclosed - Several updates to the reference server.
+ home repo 
+ * https://github.com/open-disco/open-disco-docs/issues/1 - Added open issue to explore Health-Checking feature of the DISCO server
+
