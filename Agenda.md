@@ -44,7 +44,7 @@ Be sure to join us for the early tutorial day on
 - 8:30 - 10:00 : Welcome, Breakfast at [Coffee Underground](https://goo.gl/maps/sJ2xPshLCrPXW7AR6)
 - 10:00 - 12:00 : 4 roughly ~20-30 minute talks
   - [[Stephen Mizell]]
-  - [[Sedky Abou-Shamalah]]
+  - [[Sedky Abou-Shamalah]] - Securing APIs with OIDC
   - [[Andrew Murray]] - 5 min
   - [[Michael Hibay]]- Hiding Hypermedia in Plain Sight 
 - 12:00 - 1:00 : **Lunch**
