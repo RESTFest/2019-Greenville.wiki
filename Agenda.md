@@ -15,6 +15,7 @@ Be sure to join us for the early tutorial day on
 - 9:00 - 10:30 : 3 roughly ~20-30 minute talks 
   - [[Eric Oestrich]]
   - [[Kevin Dees]] - Don't work on your weaknesses (Find your [strengths](https://www.16personalities.com/free-personality-test))
+  - [[Doug Cone]]
 - 10:30 - 10:45 : **Break**
 - 10:45 - 12:00 : 3 roughly ~20-30 minute talks
   - [[Jake Hendley]]
