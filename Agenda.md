@@ -57,7 +57,7 @@ Be sure to join us for the early tutorial day on
   - [[Dev Doshi]]
   - ???
   - ???
-  - ???
+  - [[Ryan McAllen]]
 - 4:30 - 4:45 : Daily Wrap Up
 - 4:45 - 6:00 : Head to the After Party!
 - 6:00 - until : **After Party!**
