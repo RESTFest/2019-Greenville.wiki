@@ -45,14 +45,13 @@ Be sure to join us for the early tutorial day on
   - [[Stephen Mizell]]
   - [[Sedky Abou-Shamalah]]
   - [[Andrew Murray]] - 5 min
-  - [[Michael Hibay]]- Hiding Hypermedia in Plain Sight
-  - [[Brynette Stewart]] Less than 10 minute talk 
+  - [[Michael Hibay]]- Hiding Hypermedia in Plain Sight 
 - 12:00 - 1:00 : **Lunch**
 - 1:00 - 2:30 : 3 roughly ~20-30 minute talks
   - [[Mike Amundsen]]
   - [[Ben Ramsey]] - Describe Your API With OpenAPI (~30 mins)
   - [[Andrew Elster]]
-  - ???
+  - [[Brynette Stewart]] Less than 10 minute talk
 - 2:30 - 3:00 : **Break**
 - 3:00 - 4:30 : 3 roughly ~20-30 minute talks
   - [[Dev Doshi]]
