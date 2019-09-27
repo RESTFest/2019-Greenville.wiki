@@ -50,7 +50,7 @@ Be sure to join us for the early tutorial day on
 - 12:00 - 1:00 : **Lunch**
 - 1:00 - 2:30 : 3 roughly ~20-30 minute talks
   - [[Mike Amundsen]]
-  - [[Ben Ramsey]] (~30 mins)
+  - [[Ben Ramsey]] - Describe Your API With OpenAPI (~30 mins)
   - [[Andrew Elster]]
   - ???
 - 2:30 - 3:00 : **Break**
