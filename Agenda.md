@@ -45,7 +45,7 @@ Be sure to join us for the early tutorial day on
   - [[Stephen Mizell]]
   - [[Sedky Abou-Shamalah]]
   - [[Michael Hibay]]- Hiding Hypermedia in Plain Sight
-  - ??? 
+  - [[Brynette Stewart]] Less than 10 minute talk
 - 12:00 - 1:00 : **Lunch**
 - 1:00 - 2:30 : 3 roughly ~20-30 minute talks
   - [[Mike Amundsen]]
