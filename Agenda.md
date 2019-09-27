@@ -13,6 +13,7 @@ Be sure to join us for the early tutorial day on
 
 - 8:30 - 9:00 : Welcome, Breakfast
 - 9:00 - 10:30 : 3 roughly ~20-30 minute talks [Kevin Dees - Don't work on your weaknesses](https://github.com/RESTFest/2019-Greenville/wiki/Kevin-Dees)
+  - [[Eric Oestrich]]
 - 10:30 - 10:45 : **Break**
 - 10:45 - 12:00 : 3 roughly ~20-30 minute talks
 - 12:00 - 1:00 : **Lunch**
