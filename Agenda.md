@@ -51,7 +51,7 @@ Be sure to join us for the early tutorial day on
 - 1:00 - 2:30 : 3 roughly ~20-30 minute talks
   - [[Mike Amundsen]]
   - [[Ben Ramsey]] (~30 mins)
-  - ???
+  - [[Andrew Elster]]
   - ???
 - 2:30 - 3:00 : **Break**
 - 3:00 - 4:30 : 3 roughly ~20-30 minute talks
