@@ -1,12 +1,6 @@
-Head of Integrations at [Healthify](https://www.healthify.us)
+Engineering @ the US Digital Service
 
-Civic Hacker
-
-Open Data Advocate
-
-Writer
+Civic Hacker, Open Data Advocate, Writer
 
 ## Talk
 
-Putting the 1-1 in Publ1c 1nfrastructure
-https://slides.com/switzerly/publ1c-1nfrastructure/
