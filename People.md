@@ -18,6 +18,7 @@ Please add your name, basic online persona info, and a bit about your talk. We w
 1. [[Andrew Elster]]
 1. [[John Bohannon]]
 1. [[James Neyer]]
+1. [[Clovis Djiometsa]]
 1. [[Natalie Mikešová]]
 1. [[Pamela Wood Browne]]
 1. [[Philip Prescott]]
