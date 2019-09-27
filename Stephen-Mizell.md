@@ -1,3 +1,9 @@
+# 2019
+
+- A Pragmatic Approach to GraphQL and Hypermedia
+
+# 2018
+
 [Going Beyond JSON: Representers, ASTs, and Code (slides)](https://speakerdeck.com/smizell/going-beyond-json-representers-asts-and-code)
 
 ## Some Projects Mentioned
