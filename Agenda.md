@@ -31,7 +31,7 @@ Be sure to join us for the early tutorial day on
   - [[Jason Desrosiers]] - The Hyperjump Browser
   - [[Tim Boring]] - AppCat: An Application Catalog
   - [[Rayvn Manuel]] - _the_ Taming of the Unstructured Data: A case study (20 mins)
-  - ???
+  - [[Jake Murphy]] - Unity 3d
 - 4:30 - 4:45 : Daily Wrap Up
 - 4:45 - 6:45 : Grab Dinner **Near By**
 - 6:45 - 7:00 : **Espresso Bar Open**
