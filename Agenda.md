@@ -29,7 +29,7 @@ Be sure to join us for the early tutorial day on
 - 2:30 - 3:00 : **Break**
 - 3:00 - 4:30 : 3 roughly ~20-30 minute talks
   - [[Jason Desrosiers]] - The Hyperjump Browser
-  - [[Tim Boring]]
+  - [[Tim Boring]] - AppCat: An Application Catalog
   - [[Rayvn Manuel]] - _the_ Taming of the Unstructured Data: A case study (20 mins)
   - ???
 - 4:30 - 4:45 : Daily Wrap Up
