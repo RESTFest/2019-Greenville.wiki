@@ -21,6 +21,14 @@ No matter how big or small your API, no matter the audience, internal or externa
 
 In this talk, I’ll introduce you to the basic concepts of OpenAPI, we’ll use it to create documentation for a simple API, and I’ll leave you with a few tips, tricks, and gotchas I’ve learned along the way. You should be able to take what you’ve learned and immediately begin describing your APIs with OpenAPI.
 
+### HTTP Is Dead. Long Live HTTP/2!
+
+Request for Comments (RFC) 2616 reigned supreme as the specification for the hypertext transfer protocol (HTTP) for fifteen years. Now, it’s been obsoleted by a handful of new RFCs, and HTTP/2 is a reality. In this talk, we’ll take a look at the new RFCs, discuss the differences and clarifications they make, and take a look at what’s new in HTTP/2 and what it means for you.
+
+* [Slides from a version of this talk given at Laracon US in 2016](https://speakerdeck.com/ramsey/http-is-dead-long-live-http2-laracon-2016)
+* [HTTP/2](https://http2.github.io)
+* [HTTP/3](https://http3.net)
+
 ### Let’s Build a Composer Package
 
 *The following abstract is from a workshop I’m putting together for the [php\[world\]](https://world.phparch.com) conference in October. If I give this talk here, I will pare it down and turn it into an introduction to Composer and building PHP packages with it, since many here may not be familiar with Composer. Many of the concepts will apply to packages/libraries for all programming languages.*
