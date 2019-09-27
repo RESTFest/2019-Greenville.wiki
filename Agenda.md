@@ -21,7 +21,7 @@ Be sure to join us for the early tutorial day on
   - [[Jake Hendley]]
   - [[James Neyer]]
   - [[Paul Sullivan]] - GraphQL subscriptions in Elixir/Phoenix with the Absinthe library
-  - [[Michael Hibay]]- API Design in 3 Questions
+  - [[Michael Hibay]]- API Design in 3 Questions (Lightning-ish but could be a good discussion)
 - 12:00 - 1:00 : **Lunch**
 - 1:00 - 2:00 : [Keynote](http://2019.restfest.org/east/schedule.html#keynote) by [[Lorinda Brandon]]
 - 2:00 - 2:30 : Keynote Q&A
