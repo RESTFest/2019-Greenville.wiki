@@ -2,7 +2,9 @@
 
 ![alt text](http://amundsen.com/images/mca-photos/mca-icon-d.jpg "Mike Amundsen")
 
-Mike Amundsen is Lead API Architect for the [API Academy](http://apiacademy.co) at CA Technologies. He is responsible for working with companies to provide insight into how best to capitalize on the myriad opportunities APIs present to both consumers and the enterprise.
+An internationally known author and speaker, Mike Amundsen travels the world discussing network architecture, Web development, and the intersection of technology and society. He works with companies large and small to help them capitalize on the opportunities provided by APIs, Microservices, and Digital Transformation. 
+
+Amundsen has authored numerous books and papers. He contributed to the O'Reilly book, "Continuous API Management" (2018).  His "RESTful Web Clients", was published by O'Reilly in February 2017 and he co-authored "Microservice Architecture" (June 2016). His latest book -- "Design and Build Great APIs" -- for Pragmatic Publishing is scheduled for release in late 2019. 
 
  * http://amundsen.com
  * http://github.com/mamund
@@ -17,6 +19,7 @@ _Code Patterns and Best Practices for Building Autonomous Clients_
 
 The speed of feature release for web and mobile apps continues to increase, but it can grow costly and time consuming to constantly rebuild and redeploy client applications—especially through app stores, where updates can take more than a week to appear. What if you could add new features to an existing client without repeatedly installing new versions of the application? What would the code look like? What changes are needed to create a client that can adapt to changes in the service API? How much change is reasonably possible when both the client and API are able to evolve over time?
 
+<!--
 ### Learning to Love DISCO (Discovering Interoperative Services for Continuous Operation) [Five-In-Five](Five-In-Five)
 DISCO is a simple language for managing the adding/removing of services as well as the ability to search ("find") and make connections with ("bind") registered services. 
 
@@ -24,6 +27,7 @@ DISCO is a simple language for managing the adding/removing of services as well 
  * [[ Sample DISCO Registry in NodeJS (repo) | https://github.com/rwmbook/registry]]
  * [[ Live DISCO Registry PoC | http://rwmbook-registry.herokuapp.com/]]
  * Slides (TBD)
+-->
 
 ### An Introduction to Application-Level Profile Semantics (ALPS) [Five-In-Five](Five-In-Five)
 This is a short straightforward into into ALPS and attempts to answer the questions: _"What is ALPS? and why would someone want to use it?"_ 
