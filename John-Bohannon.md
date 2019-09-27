@@ -1,4 +1,4 @@
-## imjohnbo
+## [@imjohnbo](https://twitter.com/imjohnbo)
 
 ![imjohnbo avatar](https://avatars2.githubusercontent.com/u/2993937?s=200&v=4)
 
