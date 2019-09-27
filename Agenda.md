@@ -21,6 +21,7 @@ Be sure to join us for the early tutorial day on
   - [[Jake Hendley]]
   - [[James Neyer]]
   - [[Paul Sullivan]]
+  - ???
 - 12:00 - 1:00 : **Lunch**
 - 1:00 - 2:00 : [Keynote](http://2019.restfest.org/east/schedule.html#keynote) by [[Lorinda Brandon]]
 - 2:00 - 2:30 : Keynote Q&A
@@ -29,6 +30,7 @@ Be sure to join us for the early tutorial day on
   - [[Jason Desrosiers]] - The Hyperjump Browser
   - [[Tim Boring]]
   - [[Rayvn Manuel]] - _the_ Taming of the Unstructured Data: A case study
+  - ???
 - 4:30 - 4:45 : Daily Wrap Up
 - 4:45 - 6:45 : Grab Dinner **Near By**
 - 6:45 - 7:00 : **Espresso Bar Open**
@@ -41,12 +43,21 @@ Be sure to join us for the early tutorial day on
 - 8:30 - 10:00 : Welcome, Breakfast at [Coffee Underground](https://goo.gl/maps/sJ2xPshLCrPXW7AR6)
 - 10:00 - 12:00 : 4 roughly ~20-30 minute talks
   - [[Stephen Mizell]]
+  - ???
+  - ???
+  - ??? 
 - 12:00 - 1:00 : **Lunch**
 - 1:00 - 2:30 : 3 roughly ~20-30 minute talks
   - [[Mike Amundsen]]
+  - ???
+  - ???
+  - ???
 - 2:30 - 3:00 : **Break**
 - 3:00 - 4:30 : 3 roughly ~20-30 minute talks
   - [[Dev Doshi]]
+  - ???
+  - ???
+  - ???
 - 4:30 - 4:45 : Daily Wrap Up
 - 4:45 - 6:00 : Head to the After Party!
 - 6:00 - until : **After Party!**
