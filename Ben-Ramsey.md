@@ -21,6 +21,8 @@ No matter how big or small your API, no matter the audience, internal or externa
 
 In this talk, I’ll introduce you to the basic concepts of OpenAPI, we’ll use it to create documentation for a simple API, and I’ll leave you with a few tips, tricks, and gotchas I’ve learned along the way. You should be able to take what you’ve learned and immediately begin describing your APIs with OpenAPI.
 
+* [Draft slides used for an early form of this talk at Nashville PHP](https://speakerdeck.com/ramsey/describe-your-api-with-openapi-nashville-php-may-2019)
+
 ### HTTP Is Dead. Long Live HTTP/2!
 
 Request for Comments (RFC) 2616 reigned supreme as the specification for the hypertext transfer protocol (HTTP) for fifteen years. Now, it’s been obsoleted by a handful of new RFCs, and HTTP/2 is a reality. In this talk, we’ll take a look at the new RFCs, discuss the differences and clarifications they make, and take a look at what’s new in HTTP/2 and what it means for you.
