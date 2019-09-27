@@ -1,5 +1,7 @@
 Senior Developer @ Digital Scientists
 
+twits: @jakecodesalot
+
 We build cool stuff! Node/Ruby/Python apis, Tensorflow ML jazz, Native apps, or whatever else helps the business bottom line.
 
 Talk:
