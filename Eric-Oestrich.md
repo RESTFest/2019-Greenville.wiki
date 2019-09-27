@@ -11,6 +11,7 @@ Stack Day: Showing off Grapevine
 - https://grapevine.haus/docs
 - https://github.com/oestrich/grapevine
 - https://github.com/oestrich/telnet-elixir
+- https://www.titansoftext.com/
 
 Projects:
 - https://github.com/oestrich/ex_venture
