@@ -13,7 +13,7 @@ Be sure to join us for the early tutorial day on
 
 - 8:30 - 9:00 : Welcome, Breakfast
 - 9:00 - 10:30 : 3 roughly ~20-30 minute talks 
-  - [[Eric Oestrich]]
+  - [[Eric Oestrich]] - Showing off Grapevine and it's stack
   - [[Kevin Dees]] - Don't work on your weaknesses (Find your [strengths](https://www.16personalities.com/free-personality-test))
   - [[Doug Cone]] - Planning to Scale
 - 10:30 - 10:45 : **Break**
