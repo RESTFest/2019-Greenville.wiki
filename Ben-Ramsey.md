@@ -15,4 +15,14 @@ I’m active in the PHP community. I founded [Atlanta PHP](https://atlantaphp.or
 
 ## Proposed Talks
 
-TBD
+### Describe Your API With OpenAPI
+
+No matter how big or small your API, no matter the audience, internal or external, you need to provide clear and precise documentation so that others know how to use it. Since its inception as Swagger almost ten years ago, OpenAPI has been steadily gaining ground as the de facto specification for describing REST APIs. Whether your API is yet to be built or has been around for a decade, OpenAPI is a tool you can use to document all the parts of your APIs.
+
+In this talk, I’ll introduce you to the basic concepts of OpenAPI, we’ll use it to create documentation for a simple API, and I’ll leave you with a few tips, tricks, and gotchas I’ve learned along the way. You should be able to take what you’ve learned and immediately begin describing your APIs with OpenAPI.
+
+### Let’s Build a Composer Package
+
+*The following abstract is from a workshop I’m putting together for the [php\[world\]](https://world.phparch.com) conference in October. If I give this talk here, I will pare it down and turn it into an introduction to Composer and building PHP packages with it, since many here may not be familiar with Composer. Many of the concepts will apply to packages/libraries for all programming languages.*
+
+You've downloaded and installed open source libraries, required them as Composer dependencies, and perused the source code of countless GitHub repositories. Now,  you're ready to help others by creating your own Composer package. So, what does it take to build and publish an open source library? In this session, we'll take a look at some of the common patterns open source PHP libraries follow. Along the way, we'll cover: evaluating libraries for quality, common filesystem structures, the importance of tests and how to run them on Travis CI, publishing to Packagist, interacting with a community, and more. By the end of this workshop, you will have all the tools you need to distribute your own Composer package.
