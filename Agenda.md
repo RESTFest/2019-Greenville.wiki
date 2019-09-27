@@ -39,6 +39,7 @@ Be sure to join us for the early tutorial day on
 
 - 8:30 - 10:00 : Welcome, Breakfast at [Coffee Underground](https://goo.gl/maps/sJ2xPshLCrPXW7AR6)
 - 10:00 - 12:00 : 4 roughly ~20-30 minute talks
+  - [[Stephen Mizell]]
 - 12:00 - 1:00 : **Lunch**
 - 1:00 - 2:30 : 3 roughly ~20-30 minute talks
 - 2:30 - 3:00 : **Break**
