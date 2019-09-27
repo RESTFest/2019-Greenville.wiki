@@ -44,7 +44,7 @@ Be sure to join us for the early tutorial day on
 - 10:00 - 12:00 : 4 roughly ~20-30 minute talks
   - [[Stephen Mizell]]
   - [[Sedky Abou-Shamalah]]
-  - ???
+  - [[Andrew Murray]]
   - ??? 
 - 12:00 - 1:00 : **Lunch**
 - 1:00 - 2:30 : 3 roughly ~20-30 minute talks
