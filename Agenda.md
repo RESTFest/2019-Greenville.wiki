@@ -22,12 +22,12 @@ Be sure to join us for the early tutorial day on
   - [[James Neyer]]
   - [[Paul Sullivan]] - GraphQL subscriptions in Elixir/Phoenix with the Absinthe library
   - [[Zac Hodnett]] - Programming with the Salesforce API
+  - [[Bill Zelenko]] - React Native (30 min)
 - 12:00 - 1:00 : **Lunch**
 - 1:00 - 2:00 : [Keynote](http://2019.restfest.org/east/schedule.html#keynote) by [[Lorinda Brandon]]
 - 2:00 - 2:30 : Keynote Q&A
 - 2:30 - 3:00 : **Break**
 - 3:00 - 4:30 : 3 roughly ~20-30 minute talks
-  - [[Bill Zelenko]] - React Native (30 min)
   - [[Jason Desrosiers]] - The Hyperjump Browser
   - [[Tim Boring]]
   - [[Rayvn Manuel]] - _the_ Taming of the Unstructured Data: A case study
