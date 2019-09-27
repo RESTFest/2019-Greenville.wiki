@@ -1,5 +1,5 @@
-# Code Day
-
+_See the bottom of the page for completed contributions from thid year's RESTFEst Code Day_
+ 
 We'll be crowding around laptops, building clients, servers, middle-ware, and microservices all in the name of GETing some REST.
 
 ## Focus on Service-Level Discovery on the Open Web
