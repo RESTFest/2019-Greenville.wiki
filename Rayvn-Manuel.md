@@ -17,7 +17,7 @@ Currently I am most active in organizations with missions that focus on collabor
 * https://www.hopeonesource.org/
 
 # Talk
-Taming of the Unstructured Data: A Case Study
+Taming of the Unstructured Data: A Case Study & tale of the domestication of feral data to make it searchable and prepare it for APIcation. 
 
 
 
