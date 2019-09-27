@@ -57,7 +57,7 @@ Be sure to join us for the early tutorial day on
 - 3:00 - 4:30 : 3 roughly ~20-30 minute talks
   - [[Dev Doshi]]
   - [[Natalie Mikešová]] - Do we want to generate API docs?
-  - ???
+  - [[John Bohannon]] - GitHub Actions in action
   - [[Ryan McAllen]]
 - 4:30 - 4:45 : Daily Wrap Up
 - 4:45 - 6:00 : Head to the After Party!
