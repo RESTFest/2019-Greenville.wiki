@@ -14,6 +14,20 @@ Amundsen has authored numerous books and papers. He contributed to the O'Reilly 
 ## Proposed Talks
 Below are some talk topics/ideas for this year's event.
 
+### Understanding HTTP, the Web, and REST
+_Thinking Clearly about APIs_
+
+A short review of the open standards and common practices that have helped make the internet itself and the Web in particular a great place to build and publish APIs. And how we can apply the concept of "Cepration of Concerns" to clarify our thinking on all these things.
+  
+#### Links mentioned in the talks:
+
+ * [[ Edsger W. Dijkstra | https://en.wikipedia.org/wiki/Edsger_W._Dijkstra ]]
+ * [[ RFC7540 | https://tools.ietf.org/html/rfc7540]]
+ * [[ HTTP methods registered w/ the IANA | https://www.iana.org/assignments/http-methods/http-methods.xhtml ]]
+ * [[ First WWW proposa by Tim Berners-Lee at CERN (1989) | https://www.w3.org/History/1989/proposal.html ]] 
+ * [[ Architectural Styles and the Design of Network-based Software Architectures by Roy Fielding (2000) | https://www.ics.uci.edu/~fielding/pubs/dissertation/top.htm ]]
+ * [[ Slides | ??? ]]
+
 ### Hypermedia Patterns [Featured-Talk](Featured-Talk)
 _Code Patterns and Best Practices for Building Autonomous Clients_
 
