@@ -14,7 +14,8 @@ Amundsen has authored numerous books and papers. He contributed to the O'Reilly 
 ## Proposed Talks
 Below are some talk topics/ideas for this year's event.
 
-### Understanding HTTP, the Web, and REST
+### HTTP, the Web, and REST for API Developers
+
 _Thinking Clearly about APIs_
 
 A short review of the open standards and common practices that have helped make the internet itself and the Web in particular a great place to build and publish APIs. And how we can apply the concept of "Cepration of Concerns" to clarify our thinking on all these things.
