@@ -4,3 +4,6 @@
 - (longer) Planning to scale
 - (short) Is the open web dead?
 - (short) Considering long term scale
+
+Twitter
+[@nullvariable](https://twitter.com/nullvariable)
