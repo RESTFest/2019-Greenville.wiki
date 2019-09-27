@@ -18,11 +18,11 @@ Jason is an expert in JSON Schema and is the top answer of [`jsonschema`](https:
 
 ### The Hyperjump Browser
 
-This talk will cover the [Hyperjump Browser][browser] and the [JRef media type][jref] as well as the generic hypermedia client concepts that have influenced it's design.
+This talk will cover the [Hyperjump Browser][browser] and the [JRef media type][jref] as well as the generic hypermedia client concepts that have influenced it's design. [(slides)](https://docs.google.com/presentation/d/1GohDHL6U8NmXlwfyDLLvGs23BbcShKSKzEIF8bRS10s/edit?usp=sharing)
 
 ### Hypermedia Maturity Model
 
-The [Hypermedia Maturity Model (HMM)][hmm] takes the Richardson Maturity Model (RMM) level 2 and splits it into four more levels.
+The [Hypermedia Maturity Model (HMM)][hmm] takes the Richardson Maturity Model (RMM) level 2 and splits it into four more levels. [(slides)](https://docs.google.com/presentation/d/13G0Z3frO58BZNgIZIE87ptobO9Wr48mo_W-1PjDKDB8/edit?usp=sharing)
 
 [browser]: https://github.com/jdesrosiers/hyperjump-browser
 [jref]: https://github.com/jdesrosiers/hyperjump-browser/tree/master/lib/json-reference
