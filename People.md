@@ -31,3 +31,4 @@ Please add your name, basic online persona info, and a bit about your talk. We w
 1. [[Andrew Murray]]
 1. [[Michael Hibay]]
 1. [[Dev Doshi]]
+1. [[Jake Hendley]]
