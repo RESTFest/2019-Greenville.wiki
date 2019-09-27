@@ -4,6 +4,7 @@ PHP programmer and front-end dev and business guy.
 
 - Money and business
 - Don't work on your weaknesses
+	[[Kevin's talk Discussion]]
 
 ### Connect with me
 
