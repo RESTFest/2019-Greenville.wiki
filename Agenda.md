@@ -27,6 +27,7 @@ Be sure to join us for the early tutorial day on
 - 2:00 - 2:30 : Keynote Q&A
 - 2:30 - 3:00 : **Break**
 - 3:00 - 4:30 : 3 roughly ~20-30 minute talks
+  - [[Bill Zelenko]] - React Native (30 min)
   - [[Jason Desrosiers]] - The Hyperjump Browser
   - [[Tim Boring]]
   - [[Rayvn Manuel]] - _the_ Taming of the Unstructured Data: A case study
