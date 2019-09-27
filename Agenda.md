@@ -17,6 +17,7 @@ Be sure to join us for the early tutorial day on
   - [[Kevin Dees]] - Don't work on your weaknesses
 - 10:30 - 10:45 : **Break**
 - 10:45 - 12:00 : 3 roughly ~20-30 minute talks
+- [[Jake Hendley]]
 - 12:00 - 1:00 : **Lunch**
 - 1:00 - 2:00 : [Keynote](http://2019.restfest.org/east/schedule.html#keynote) by [[Lorinda Brandon]]
 - 2:00 - 2:30 : Keynote Q&A
