@@ -5,4 +5,4 @@
 Hi there! 👋 In the past, I've worked on IoT, frontend, backend, and mobile. So I have some basic skillz in websites I can share, I guess, but more importantly, I'd love to learn from you!
 
 ## Potential talks
-* TBD
+* GitHub Actions in action
