@@ -8,6 +8,7 @@
 
 ## Some Projects Mentioned
 
+* [Graphable JSON](https://github.com/smizell/graphablejson)
 * [Refract Project](https://github.com/refractproject)
 * [Minim (Refract Library)](https://github.com/refractproject/minim)
 * [Tree Branch](https://github.com/smizell/treebranch)
