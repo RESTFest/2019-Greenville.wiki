@@ -20,7 +20,7 @@ Be sure to join us for the early tutorial day on
 - 10:45 - 12:00 : 3 roughly ~20-30 minute talks
   - [[Jake Hendley]]
   - [[James Neyer]]
-  - [[Paul Sullivan]]
+  - [[Paul Sullivan]] - GraphQL subscriptions in Elixir/Phoenix with the Absinthe library
   - ???
 - 12:00 - 1:00 : **Lunch**
 - 1:00 - 2:00 : [Keynote](http://2019.restfest.org/east/schedule.html#keynote) by [[Lorinda Brandon]]
