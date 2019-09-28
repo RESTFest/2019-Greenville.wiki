@@ -54,11 +54,11 @@ Be sure to join us for the early tutorial day on
   - [[Ben Ramsey]] - Describe Your API With OpenAPI (~30 mins)
 - 2:30 - 3:00 : **Break**
 - 3:00 - 4:30 : 3 roughly ~20-30 minute talks
+  - [[Mike Amundsen]] - HTTP, the Web, and REST for API Developers
   - [[Shelby Switzer]] - When your ~API~ data is the contract
   - [[Dev Doshi]] - Yet Another API Description Format
   - [[Natalie Mikešová]] - Do we want to generate API docs?
   - [[John Bohannon]] - GitHub Actions in action
-  - [[Mike Amundsen]] - HTTP, the Web, and REST for API Developers
   - [[Ryan McAllen]]
 - 4:30 - 4:45 : Daily Wrap Up
 - 4:45 - 6:00 : Head to the After Party!
