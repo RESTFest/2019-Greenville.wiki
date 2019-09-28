@@ -46,7 +46,7 @@ Be sure to join us for the early tutorial day on
   - [[Stephen Mizell]]
   - [[Sedky Abou-Shamalah]] - Securing APIs with OIDC (leaving afternoon)
   - [[Andrew Murray]] - 5 min
-  - [[Michael Hibay]]- Hiding Hypermedia in Plain Sight 
+  - [[Michael Hibay]]- API Design in 3 Questions 
   - [[Shelby Switzer]] - When your ~API~ data is the contract
 - 12:00 - 1:00 : **Lunch**
 - 1:00 - 2:30 : 3 roughly ~20-30 minute talks
