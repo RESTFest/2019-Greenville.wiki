@@ -22,4 +22,4 @@ No matter how big or small your API, no matter the audience, internal or externa
 
 In this talk, I’ll introduce you to the basic concepts of OpenAPI, we’ll use it to create documentation for a simple API, and I’ll leave you with a few tips, tricks, and gotchas I’ve learned along the way. You should be able to take what you’ve learned and immediately begin describing your APIs with OpenAPI.
 
-* [Slides on Speaker Deck](https://speakerdeck.com/ramsey/describe-your-api-with-openapi-restfest-2019) ([Download PDF for clickable links](https://speakerd.s3.amazonaws.com/presentations/e733814d1ecf43d9bd8fe0c119e8f82b/Describe_Your_API_With_OpenAPI_-_RESTfest.pdf))
+* [Slides on Speaker Deck](https://speakerdeck.com/ramsey/describe-your-api-with-openapi-restfest-2019) ([Download PDF for clickable links](https://github.com/RESTFest/2019-Greenville/raw/master/presentations/ben_ramsey-Describe_Your_API_With_OpenAPI_-_RESTfest.pdf))
