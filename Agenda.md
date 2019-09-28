@@ -53,8 +53,9 @@ Be sure to join us for the early tutorial day on
   - [[Brynette Stewart]] - Machine Learning and the Future of APIs? 
   - [[Andrew Elster]]
   - [[Ben Ramsey]] - Describe Your API With OpenAPI (~30 mins)
-  - [[Mike Amundsen]] - HTTP, the Web, and REST for API Developers- 2:30 - 3:00 : **Break**
-- 3:00 - 4:30 : 3 roughly ~20-30 minute talks
+  - [[Mike Amundsen]] - HTTP, the Web, and REST for API Developers
+  - 2:30 - 3:00 : **Break**
+  - 3:00 - 4:30 : 3 roughly ~20-30 minute talks
   - [[Dev Doshi]] - Yet Another API Description Format
   - [[Natalie Mikešová]] - Do we want to generate API docs?
   - [[John Bohannon]] - GitHub Actions in action
