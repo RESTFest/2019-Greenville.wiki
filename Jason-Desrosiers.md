@@ -2,6 +2,7 @@
 
 * Github: [jdesrosiers](https://github.com/jdesrosiers)
 * Twitter: [@jasondesrosiers](https://twitter.com/jasondesrosiers)
+* Linked In: [Jason Desrosiers](https://www.linkedin.com/in/jason-desrosiers-82a79b4)
 * Blog: [Jason Desrosiers @ 8thLight](https://8thlight.com/blog/jason-desrosiers/)
 
 ## Hypermedia
