@@ -14,7 +14,7 @@ I’m active in the PHP community. I founded [Atlanta PHP](https://atlantaphp.or
  * https://linkedin.com/in/benramsey
  * ben@benramsey.com
 
-## Proposed Talks
+## Talks
 
 ### Describe Your API With OpenAPI
 
