@@ -2,6 +2,7 @@
 
 ## Talk ideas
 - (longer) Planning to scale
+  - https://github.com/RESTFest/2019-Greenville/blob/master/presentations/Planningtoscale.pdf
 - (short) Is the open web dead?
 - (short) Considering long term scale
 
