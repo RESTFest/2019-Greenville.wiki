@@ -31,7 +31,6 @@ Be sure to join us for the early tutorial day on
   - [[Jason Desrosiers]] - The Hyperjump Browser
   - [[Tim Boring]] - AppCat: An Application Catalog
   - [[Rayvn Manuel]] - [Taming of the Unstructured Data](https://github.com/RESTFest/2019-Greenville/blob/master/presentations/RManuel_RestFest2019_FBSearch.pdf) (20 mins)
-(../../blob/master/presentations/RManuel_RestFest2019_FBSearch.pdf)
   - [[Jake Murphy]] - Unity 3d
 - 4:30 - 4:45 : Daily Wrap Up
 - 4:45 - 6:45 : Grab Dinner **Near By**
