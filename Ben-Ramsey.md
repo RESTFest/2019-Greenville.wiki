@@ -12,6 +12,7 @@ I’m active in the PHP community. I founded [Atlanta PHP](https://atlantaphp.or
  * https://github.com/ramsey
  * https://twitter.com/ramsey
  * https://linkedin.com/in/benramsey
+ * ben@benramsey.com
 
 ## Proposed Talks
 
