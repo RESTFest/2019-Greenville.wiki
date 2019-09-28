@@ -47,6 +47,7 @@ Be sure to join us for the early tutorial day on
   - [[Sedky Abou-Shamalah]] - Securing APIs with OIDC
   - [[Andrew Murray]] - 5 min
   - [[Michael Hibay]]- Hiding Hypermedia in Plain Sight 
+  - [[Shelby Switzer]]
 - 12:00 - 1:00 : **Lunch**
 - 1:00 - 2:30 : 3 roughly ~20-30 minute talks
   - [[Mike Amundsen]] - HTTP, the Web, and REST for API Developers
