@@ -43,7 +43,7 @@ Be sure to join us for the early tutorial day on
 
 - 8:30 - 10:00 : Welcome, Breakfast at [Coffee Underground](https://goo.gl/maps/sJ2xPshLCrPXW7AR6)
 - 10:00 - 12:00 : 4 roughly ~20-30 minute talks
-  - [[Stephen Mizell]]
+  - [[Stephen Mizell]] - A Look a Racket
   - [[Sedky Abou-Shamalah]] - Securing APIs with OIDC (leaving afternoon)
   - [[Andrew Murray]] - 5 min
   - [[Michael Hibay]]- API Design in 3 Questions 
