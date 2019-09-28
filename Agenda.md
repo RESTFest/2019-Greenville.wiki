@@ -42,13 +42,13 @@ Be sure to join us for the early tutorial day on
 ## Saturday - September 28 - Final Day! / Lightning talks / After Party
 
 - 8:30 - 10:00 : Welcome, Breakfast at [Coffee Underground](https://goo.gl/maps/sJ2xPshLCrPXW7AR6)
-- 10:00 - 12:00 : 4 roughly ~20-30 minute talks
+- 10:00 - 12:30 : 4 roughly ~20-30 minute talks
   - [[Stephen Mizell]] - A Look a Racket
   - [[Sedky Abou-Shamalah]] - Securing APIs with OIDC (leaving afternoon)
   - [[Andrew Murray]] - Lion's Mane Mushrooms
   - [[Michael Hibay]]- API Design in 3 Questions 
-- 12:00 - 1:00 : **Lunch**
-- 1:00 - 2:30 : 3 roughly ~20-30 minute talks
+- 12:30 - 1:00ish : **Lunch**
+- 1:00 - 2:30 : 4 roughly ~20-30 minute talks
   - [[Brynette Stewart]] - Machine Learning and the Future of APIs? 
   - [[Andrew Elster]]
   - [[Ben Ramsey]] - Describe Your API With OpenAPI (~30 mins)
