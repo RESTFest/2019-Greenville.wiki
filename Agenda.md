@@ -50,9 +50,9 @@ Be sure to join us for the early tutorial day on
   - [[Shelby Switzer]]
 - 12:00 - 1:00 : **Lunch**
 - 1:00 - 2:30 : 3 roughly ~20-30 minute talks
+  - [[Brynette Stewart]] - Machine Learning and the Future of APIs? (I have a 5:30 flight) 
   - [[Mike Amundsen]] - HTTP, the Web, and REST for API Developers
   - [[Andrew Elster]]
-  - [[Brynette Stewart]] Less than 10 minute talk
   - [[Ben Ramsey]] - Describe Your API With OpenAPI (~30 mins)
 - 2:30 - 3:00 : **Break**
 - 3:00 - 4:30 : 3 roughly ~20-30 minute talks
