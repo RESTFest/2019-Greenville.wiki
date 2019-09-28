@@ -53,19 +53,23 @@ Be sure to join us for the early tutorial day on
   - [[Andrew Elster]] - About the Earnnest FinTech company
   - [[Ben Ramsey]] - Describe Your API With OpenAPI (~30 mins)
 - 2:30 - 3:00 : **Break**
-- 3:00 - 4:30 : 3 roughly ~20-30 minute talks
+- 3:00 - 5:00 : 3 roughly ~20-30 minute talks
   - [[Mike Amundsen]] - HTTP, the Web, and REST for API Developers
   - [[Shelby Switzer]] - When your ~API~ data is the contract
   - [[Dev Doshi]] - Yet Another API Description Format
   - [[Natalie Mikešová]] - Do we want to generate API docs?
   - [[John Bohannon]] - GitHub Actions in action
   - [[Ryan McAllen]]
-- 4:30 - 4:45 : Daily Wrap Up
-- 4:45 - 6:00 : Head to the After Party!
+- 5:00 - 5:15 : Daily Wrap Up
+- 5:15 - 6:00 : Head to the After Party!
 - 6:00 - until : **After Party!**
   - World Piece - [map](https://goo.gl/maps/FHCpmy99ZTEjrKrA9), [menu](https://github.com/RESTFest/2019-Greenville/blob/master/World-Piece-menu.pdf)
   - [walking directions]()
   - a *free* trolley/bus is also available - [trolley tracker app/site](http://trackthetrolley.com/) and [schedule](https://greenvillesc.gov/597/Trolley)
+ - 6:30 : pre-ordered pizza's will be ready! See [menu](https://github.com/RESTFest/2019-Greenville/blob/master/World-Piece-menu.pdf) for descriptions.
+   - 3 order of Garlic Knots
+   - 1 of each veg - Margherita, Florentine, Mediterranean
+   - 1 of each meat - Five Meats, Supremo, John Dough
 
 ## Sunday - September 29 - (optional hangout) Brunch at Coffee Underground
 - 9:00 am - Sunday Brunch options...put your name after your preference.
