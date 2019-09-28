@@ -45,7 +45,7 @@ Be sure to join us for the early tutorial day on
 - 10:00 - 12:00 : 4 roughly ~20-30 minute talks
   - [[Stephen Mizell]] - A Look a Racket
   - [[Sedky Abou-Shamalah]] - Securing APIs with OIDC (leaving afternoon)
-  - [[Andrew Murray]] - 5 min
+  - [[Andrew Murray]] - Lion's Maine Mushroom and Memory
   - [[Michael Hibay]]- API Design in 3 Questions 
 - 12:00 - 1:00 : **Lunch**
 - 1:00 - 2:30 : 3 roughly ~20-30 minute talks
