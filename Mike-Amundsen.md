@@ -27,7 +27,7 @@ A short review of the open standards and common practices that have helped make 
  * [[ HTTP methods registered w/ the IANA | https://www.iana.org/assignments/http-methods/http-methods.xhtml ]]
  * [[ WWW proposal by Tim Berners-Lee at CERN (1989) | https://www.w3.org/History/1989/proposal.html ]] 
  * [[ Architectural Styles and the Design of Network-based Software Architectures by Roy Fielding (2000) | https://www.ics.uci.edu/~fielding/pubs/dissertation/top.htm ]]
- * [[ Slides | ??? ]]
+ * [[ Slides | /presentations/2019-09-restfest-slides.pdf ]]
 
 ### Hypermedia Patterns [Featured-Talk](Featured-Talk)
 _Code Patterns and Best Practices for Building Autonomous Clients_
