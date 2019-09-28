@@ -50,7 +50,7 @@ Be sure to join us for the early tutorial day on
 - 12:30 - 1:00ish : **Lunch**
 - 1:00 - 2:30 : 4 roughly ~20-30 minute talks
   - [[Brynette Stewart]] - Machine Learning and the Future of APIs? 
-  - [[Andrew Elster]]
+  - [[Andrew Elster]] - About the Earnnest FinTech company
   - [[Ben Ramsey]] - Describe Your API With OpenAPI (~30 mins)
   - [[Shelby Switzer]] - When your ~API~ data is the contract
   - [[Mike Amundsen]] - HTTP, the Web, and REST for API Developers
