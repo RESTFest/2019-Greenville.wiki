@@ -12,7 +12,7 @@ Michael Hibay is an API Evangelist, Enterprise Architect at [Vanguard](https://v
 ## Proposed Talks
 Below are some talk topics/ideas for this year's event.
 
-### Microservice API Design in 3 Questions [Five-In-Five](Five-In-Five)
+### Microservice API Design in 3 Questions [Featured-Talk](Featured-Talk)
 10 years of API design and development boiled down into three easy questions.
  * Slides (TBD)
 
