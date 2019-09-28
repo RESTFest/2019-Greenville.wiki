@@ -72,7 +72,7 @@ Be sure to join us for the early tutorial day on
    - 1 of each meat - Five Meats, Supremo, John Dough
 
 ## Sunday - September 29 - (optional hangout) Brunch at Coffee Underground
-- 9:00 am - Sunday Brunch options...put your name after your preference.
+- 9:00 am "ish" - Sunday Brunch - show up, find friendly faces.
   - **[Crepe du Jour](https://www.crepedujour.cafe/our-menu) ([menu](https://cdn.website.thryv.com/61835da0e5884701bae4bf87501ee5ac/files/uploaded/190426%20AM%20Crepe%20du%20Jour.pdf))**
   - ~~[Roost](https://roostrestaurant.com/) ([menu](https://roostrestaurant.com/our-menu/))~~
   - ~~(not veg* friendly...) [Tupelo Honey](https://tupelohoneycafe.com/location/greenville/) ([menu](https://tupelohoneycafe.com/location/greenville/menus/#brunch-menu))~~
