@@ -64,6 +64,8 @@ Be sure to join us for the early tutorial day on
 - 4:45 - 6:00 : Head to the After Party!
 - 6:00 - until : **After Party!**
   - World Piece - [map](https://goo.gl/maps/FHCpmy99ZTEjrKrA9), [menu](https://github.com/RESTFest/2019-Greenville/blob/master/World-Piece-menu.pdf)
+  - [walking directions]()
+  - a *free* trolley/bus is also available - [trolley tracker app/site](http://trackthetrolley.com/) and [schedule](https://greenvillesc.gov/597/Trolley)
 
 ## Sunday - September 29 - (optional hangout) Brunch at Coffee Underground
 - 9:30 am - [[Sunday Brunch]]
