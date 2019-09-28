@@ -52,9 +52,9 @@ Be sure to join us for the early tutorial day on
   - [[Brynette Stewart]] - Machine Learning and the Future of APIs? 
   - [[Andrew Elster]] - About the Earnnest FinTech company
   - [[Ben Ramsey]] - Describe Your API With OpenAPI (~30 mins)
-  - [[Shelby Switzer]] - When your ~API~ data is the contract
 - 2:30 - 3:00 : **Break**
 - 3:00 - 4:30 : 3 roughly ~20-30 minute talks
+  - [[Shelby Switzer]] - When your ~API~ data is the contract
   - [[Dev Doshi]] - Yet Another API Description Format
   - [[Natalie Mikešová]] - Do we want to generate API docs?
   - [[John Bohannon]] - GitHub Actions in action
