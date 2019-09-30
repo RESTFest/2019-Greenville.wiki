@@ -59,7 +59,7 @@ Be sure to join us for the early tutorial day on
   - [[Dev Doshi]] - Yet Another API Description Format
   - [[Natalie Mikešová]] - Do we want to generate API docs?
   - [[John Bohannon]] - GitHub Actions in action
-  - [[Ryan McAllen]]
+  - [[Ryan McAllen]] - [Say Good!](https://docs.google.com/presentation/d/1kaFq7W4xsPAyy83nttlVEvbB3abSb0fuS07op6OTqK4/edit)
 - 5:00 - 5:15 : Daily Wrap Up
 - 5:15 - 6:00 : Head to the After Party!
 - 6:00 - until : **After Party!**
