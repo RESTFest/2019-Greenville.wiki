@@ -4,6 +4,8 @@ Apiary purpose is to help people design their APIs, properly describe and test t
 
 Is it worth generating your API description?
 
+https://slides.com/mikesovanatalie/deck
+
 BIO:
 
 Junior front-end developer in Apiary Oracle. Love & hate relationship with Javascript.
