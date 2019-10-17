@@ -18,7 +18,7 @@ Be sure to join us for the early tutorial day on
   - [[Doug Cone]] - Planning to Scale
 - 10:30 - 10:45 : **Break**
 - 10:45 - 12:00 : 3 roughly ~20-30 minute talks
-  - [[Jake Hendley]]
+  - [[Jake Hendley]] - Tensorflow and Python at scale
   - [[James Neyer]]
   - [[Paul Sullivan]] - GraphQL subscriptions in Elixir/Phoenix with the Absinthe library
   - [[Zac Hodnett]] - Programming with the Salesforce API
